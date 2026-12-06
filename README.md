@@ -16,7 +16,7 @@ A Prolog expert system for choosing among 10 San Francisco café branches from a
 - `test-cases.json` and `test-results.json` preserve the four expected and actual Prolog runs.
 - The source archive includes those records, the source knowledge model, the browser source, the unchanged SWI-Prolog runtime and its license, and the test runner.
 
-Extract `SF-Cafe-Finder-Source.zip` and run `node work/verify.mjs` from the extracted root to reproduce the four consultations, 28 edge assertions and the terminal interview replay. Run `node work/build-data.mjs` and then `node work/build-ui.mjs` to rebuild the app.
+Extract `SF-Cafe-Finder-Source.zip` and run `node work/verify.mjs` from the extracted root to reproduce the four consultations, 31 edge assertions and the terminal interview replay. Run `node work/build-data.mjs` and then `node work/build-ui.mjs` to rebuild the app.
 
 ## Field test
 

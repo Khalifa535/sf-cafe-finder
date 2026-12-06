@@ -156,9 +156,10 @@ relevant(wifi, A) :- !, memberchk(purpose-work, A).
 relevant(_, _).
 
 next_question(A, Key, Prompt, Menu) :-
-    question(Key, Prompt, Menu),
-    relevant(Key, A),
-    \+ memberchk(Key-_, A), !.
+    question(NextKey, NextPrompt, NextMenu),
+    relevant(NextKey, A),
+    \+ memberchk(NextKey-_, A), !,
+    Key = NextKey, Prompt = NextPrompt, Menu = NextMenu.
 
 valid_value(time, V) :- !, integer(V), between(0, 1439, V).
 valid_value(Menu, V) :- memberchk(V-_, Menu).
