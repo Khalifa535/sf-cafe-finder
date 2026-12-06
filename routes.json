@@ -1,0 +1,132 @@
+{
+  "coords": {
+    "jane": {
+      "lat": 37.789137211471,
+      "lon": -122.433959881294,
+      "address": "2123 FILLMORE ST, SAN FRANCISCO, CA, 94115",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2123+Fillmore+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "teaspoon": {
+      "lat": 37.796198718547,
+      "lon": -122.421892708152,
+      "address": "2125 POLK ST, SAN FRANCISCO, CA, 94109",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2125+Polk+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "origin": {
+      "lat": 37.799045739367,
+      "lon": -122.423924546998,
+      "address": "2550 VAN NESS AVE, SAN FRANCISCO, CA, 94109",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2550+Van+Ness+Ave&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "haraz": {
+      "lat": 37.788029484436,
+      "lon": -122.423469959841,
+      "address": "1452 FRANKLIN ST, SAN FRANCISCO, CA, 94109",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=1452+Franklin+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "movement": {
+      "lat": 37.794723182918,
+      "lon": -122.410268715342,
+      "address": "1030 WASHINGTON ST, SAN FRANCISCO, CA, 94108",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=1030+Washington+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "le_marais": {
+      "lat": 37.787909383558,
+      "lon": -122.41937052332,
+      "address": "1138 SUTTER ST, SAN FRANCISCO, CA, 94109",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=1138+Sutter+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "philz": {
+      "lat": 37.797490440672,
+      "lon": -122.422006782629,
+      "address": "2234 POLK ST, SAN FRANCISCO, CA, 94109",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2234+Polk+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "peets": {
+      "lat": 37.800684145554,
+      "lon": -122.437754642003,
+      "address": "2080 CHESTNUT ST, SAN FRANCISCO, CA, 94123",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2080+Chestnut+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "fort_mason": {
+      "lat": 37.80526140413,
+      "lon": -122.43215792061,
+      "address": "2 MARINA BLVD, SAN FRANCISCO, CA, 94123",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2+Marina+Blvd&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "sightglass": {
+      "lat": 37.777074798147,
+      "lon": -122.408356755173,
+      "address": "270 7TH ST, SAN FRANCISCO, CA, 94103",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=270+7th+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    },
+    "starbucks": {
+      "lat": 37.796542324674,
+      "lon": -122.421962162173,
+      "address": "2165 POLK ST, SAN FRANCISCO, CA, 94109",
+      "source": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2165+Polk+St&city=San+Francisco&state=CA&benchmark=Public_AR_Current&format=json"
+    }
+  },
+  "routes": {
+    "jane": {
+      "minutes": 26,
+      "seconds": 1545.724,
+      "km": 1.998,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.789137211471%2C%22lon%22%3A-122.433959881294%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "teaspoon": {
+      "minutes": 7,
+      "seconds": 380.448,
+      "km": 0.474,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.796198718547%2C%22lon%22%3A-122.421892708152%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "haraz": {
+      "minutes": 18,
+      "seconds": 1065.864,
+      "km": 1.372,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.788029484436%2C%22lon%22%3A-122.423469959841%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "movement": {
+      "minutes": 24,
+      "seconds": 1380.199,
+      "km": 1.869,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.794723182918%2C%22lon%22%3A-122.410268715342%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "le_marais": {
+      "minutes": 19,
+      "seconds": 1121.541,
+      "km": 1.495,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.787909383558%2C%22lon%22%3A-122.41937052332%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "philz": {
+      "minutes": 5,
+      "seconds": 290.58,
+      "km": 0.336,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.797490440672%2C%22lon%22%3A-122.422006782629%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "peets": {
+      "minutes": 18,
+      "seconds": 1068.553,
+      "km": 1.544,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.800684145554%2C%22lon%22%3A-122.437754642003%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "fort_mason": {
+      "minutes": 16,
+      "seconds": 956.46,
+      "km": 1.412,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.80526140413%2C%22lon%22%3A-122.43215792061%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "sightglass": {
+      "minutes": 40,
+      "seconds": 2397.726,
+      "km": 3.386,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.777074798147%2C%22lon%22%3A-122.408356755173%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    },
+    "starbucks": {
+      "minutes": 6,
+      "seconds": 350.375,
+      "km": 0.436,
+      "source": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A37.799045739367%2C%22lon%22%3A-122.423924546998%7D%2C%7B%22lat%22%3A37.796542324674%2C%22lon%22%3A-122.421962162173%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+    }
+  }
+}

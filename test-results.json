@@ -1,0 +1,744 @@
+[
+  {
+    "id": "early",
+    "expected": [
+      "philz",
+      "starbucks",
+      "fort_mason",
+      "peets"
+    ],
+    "result": {
+      "excluded": [
+        {
+          "address": "270 7th St",
+          "basket": {
+            "cents": 525,
+            "drink": "Quick Cup Drip, 10 oz",
+            "food": ""
+          },
+          "hours": [
+            390,
+            1020
+          ],
+          "id": "sightglass",
+          "name": "Sightglass SoMa",
+          "reasons": [
+            "walk_limit"
+          ],
+          "walk": 40
+        },
+        {
+          "address": "1030 Washington St",
+          "basket": {
+            "cents": 400,
+            "drink": "Quick Filter",
+            "food": ""
+          },
+          "hours": [
+            420,
+            840
+          ],
+          "id": "movement",
+          "name": "The Coffee Movement Chinatown",
+          "reasons": [
+            "outside_hours",
+            "walk_limit"
+          ],
+          "walk": 24
+        },
+        {
+          "address": "2125 Polk St",
+          "basket": {
+            "cents": 675,
+            "drink": "Vietnamese coffee",
+            "food": ""
+          },
+          "hours": [
+            660,
+            1260
+          ],
+          "id": "teaspoon",
+          "name": "Teaspoon Polk",
+          "reasons": [
+            "outside_hours",
+            "budget"
+          ],
+          "walk": 7
+        },
+        {
+          "address": "1452 Franklin St",
+          "basket": {
+            "cents": 350,
+            "drink": "House brew",
+            "food": ""
+          },
+          "hours": [
+            420,
+            1380
+          ],
+          "id": "haraz",
+          "name": "Haraz Coffee House Franklin",
+          "reasons": [
+            "outside_hours"
+          ],
+          "walk": 18
+        },
+        {
+          "address": "1138 Sutter St",
+          "basket": {
+            "cents": 450,
+            "drink": "Iced coffee",
+            "food": ""
+          },
+          "hours": [
+            480,
+            840
+          ],
+          "id": "le_marais",
+          "name": "Le Marais Bakery Sutter",
+          "reasons": [
+            "outside_hours"
+          ],
+          "walk": 19
+        },
+        {
+          "address": "2123 Fillmore St",
+          "basket": {
+            "cents": 450,
+            "drink": "Brewed coffee",
+            "food": ""
+          },
+          "hours": [
+            420,
+            1020
+          ],
+          "id": "jane",
+          "name": "Jane on Fillmore",
+          "reasons": [
+            "outside_hours",
+            "walk_limit"
+          ],
+          "walk": 26
+        }
+      ],
+      "matches": [
+        {
+          "address": "2234 Polk St",
+          "basket": {
+            "cents": 495,
+            "drink": "Philtered Soul (starting price)",
+            "food": ""
+          },
+          "hours": [
+            315,
+            1020
+          ],
+          "id": "philz",
+          "name": "Philz Russian Hill",
+          "reasons": [],
+          "walk": 5
+        },
+        {
+          "address": "2165 Polk St",
+          "basket": {
+            "cents": 415,
+            "drink": "Christmas Blonde Roast (seasonal)",
+            "food": ""
+          },
+          "hours": [
+            270,
+            1200
+          ],
+          "id": "starbucks",
+          "name": "Starbucks Polk Street",
+          "reasons": [],
+          "walk": 6
+        },
+        {
+          "address": "2 Marina Blvd, Gatehouse",
+          "basket": {
+            "cents": 350,
+            "drink": "Equator Blend coffee, 10 oz",
+            "food": ""
+          },
+          "hours": [
+            390,
+            1020
+          ],
+          "id": "fort_mason",
+          "name": "Equator Fort Mason",
+          "reasons": [],
+          "walk": 16
+        },
+        {
+          "address": "2080 Chestnut St",
+          "basket": {
+            "cents": 380,
+            "drink": "Featured dark roast, small",
+            "food": ""
+          },
+          "hours": [
+            330,
+            1140
+          ],
+          "id": "peets",
+          "name": "Peet's Chestnut",
+          "reasons": [],
+          "walk": 18
+        }
+      ]
+    }
+  },
+  {
+    "id": "sunday",
+    "expected": [
+      "starbucks",
+      "teaspoon",
+      "fort_mason",
+      "peets",
+      "haraz"
+    ],
+    "result": {
+      "excluded": [
+        {
+          "address": "270 7th St",
+          "basket": {
+            "cents": 1275,
+            "drink": "Matcha Tonic",
+            "food": "Butter croissant"
+          },
+          "hours": [
+            420,
+            1020
+          ],
+          "id": "sightglass",
+          "name": "Sightglass SoMa",
+          "reasons": [
+            "walk_limit"
+          ],
+          "walk": 40
+        },
+        {
+          "address": "1030 Washington St",
+          "basket": null,
+          "hours": [
+            420,
+            960
+          ],
+          "id": "movement",
+          "name": "The Coffee Movement Chinatown",
+          "reasons": [
+            "walk_limit",
+            "basket_unknown"
+          ],
+          "walk": 24
+        },
+        {
+          "address": "2234 Polk St",
+          "basket": null,
+          "hours": [
+            360,
+            1020
+          ],
+          "id": "philz",
+          "name": "Philz Russian Hill",
+          "reasons": [
+            "basket_unknown"
+          ],
+          "walk": 5
+        },
+        {
+          "address": "1138 Sutter St",
+          "basket": {
+            "cents": 1050,
+            "drink": "Matcha latte",
+            "food": "Butter croissant"
+          },
+          "hours": [
+            480,
+            900
+          ],
+          "id": "le_marais",
+          "name": "Le Marais Bakery Sutter",
+          "reasons": [
+            "closes_during_visit"
+          ],
+          "walk": 19
+        },
+        {
+          "address": "2123 Fillmore St",
+          "basket": null,
+          "hours": [
+            480,
+            1020
+          ],
+          "id": "jane",
+          "name": "Jane on Fillmore",
+          "reasons": [
+            "walk_limit",
+            "basket_unknown"
+          ],
+          "walk": 26
+        }
+      ],
+      "matches": [
+        {
+          "address": "2165 Polk St",
+          "basket": {
+            "cents": 1350,
+            "drink": "Matcha Latte",
+            "food": "Egg White & Roasted Red Pepper Egg Bites"
+          },
+          "hours": [
+            270,
+            1200
+          ],
+          "id": "starbucks",
+          "name": "Starbucks Polk Street",
+          "reasons": [],
+          "walk": 6
+        },
+        {
+          "address": "2125 Polk St",
+          "basket": {
+            "cents": 1075,
+            "drink": "Matcha Royale Classic",
+            "food": "Lemon cake"
+          },
+          "hours": [
+            660,
+            1260
+          ],
+          "id": "teaspoon",
+          "name": "Teaspoon Polk",
+          "reasons": [],
+          "walk": 7
+        },
+        {
+          "address": "2 Marina Blvd, Gatehouse",
+          "basket": {
+            "cents": 1050,
+            "drink": "Matcha latte",
+            "food": "Butter croissant"
+          },
+          "hours": [
+            420,
+            1020
+          ],
+          "id": "fort_mason",
+          "name": "Equator Fort Mason",
+          "reasons": [],
+          "walk": 16
+        },
+        {
+          "address": "2080 Chestnut St",
+          "basket": {
+            "cents": 1055,
+            "drink": "Matcha latte, small",
+            "food": "Butter croissant"
+          },
+          "hours": [
+            330,
+            1140
+          ],
+          "id": "peets",
+          "name": "Peet's Chestnut",
+          "reasons": [],
+          "walk": 18
+        },
+        {
+          "address": "1452 Franklin St",
+          "basket": {
+            "cents": 1135,
+            "drink": "Matcha latte",
+            "food": "Walnut baklava square"
+          },
+          "hours": [
+            420,
+            1380
+          ],
+          "id": "haraz",
+          "name": "Haraz Coffee House Franklin",
+          "reasons": [],
+          "walk": 18
+        }
+      ]
+    }
+  },
+  {
+    "id": "laptop",
+    "expected": [
+      "fort_mason",
+      "haraz",
+      "peets"
+    ],
+    "result": {
+      "excluded": [
+        {
+          "address": "270 7th St",
+          "basket": {
+            "cents": 525,
+            "drink": "Quick Cup Drip, 10 oz",
+            "food": ""
+          },
+          "hours": [
+            390,
+            1020
+          ],
+          "id": "sightglass",
+          "name": "Sightglass SoMa",
+          "reasons": [
+            "walk_limit",
+            "wifi_no",
+            "budget"
+          ],
+          "walk": 40
+        },
+        {
+          "address": "1030 Washington St",
+          "basket": {
+            "cents": 400,
+            "drink": "Quick Filter",
+            "food": ""
+          },
+          "hours": [
+            420,
+            840
+          ],
+          "id": "movement",
+          "name": "The Coffee Movement Chinatown",
+          "reasons": [
+            "walk_limit",
+            "laptop_no",
+            "wifi_no"
+          ],
+          "walk": 24
+        },
+        {
+          "address": "2234 Polk St",
+          "basket": {
+            "cents": 495,
+            "drink": "Philtered Soul (starting price)",
+            "food": ""
+          },
+          "hours": [
+            315,
+            1020
+          ],
+          "id": "philz",
+          "name": "Philz Russian Hill",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 5
+        },
+        {
+          "address": "2125 Polk St",
+          "basket": {
+            "cents": 675,
+            "drink": "Vietnamese coffee",
+            "food": ""
+          },
+          "hours": [
+            660,
+            1260
+          ],
+          "id": "teaspoon",
+          "name": "Teaspoon Polk",
+          "reasons": [
+            "outside_hours",
+            "wifi_unknown",
+            "budget"
+          ],
+          "walk": 7
+        },
+        {
+          "address": "1138 Sutter St",
+          "basket": {
+            "cents": 450,
+            "drink": "Iced coffee",
+            "food": ""
+          },
+          "hours": [
+            480,
+            840
+          ],
+          "id": "le_marais",
+          "name": "Le Marais Bakery Sutter",
+          "reasons": [
+            "laptop_unknown",
+            "wifi_unknown",
+            "budget"
+          ],
+          "walk": 19
+        },
+        {
+          "address": "2123 Fillmore St",
+          "basket": {
+            "cents": 450,
+            "drink": "Brewed coffee",
+            "food": ""
+          },
+          "hours": [
+            420,
+            1020
+          ],
+          "id": "jane",
+          "name": "Jane on Fillmore",
+          "reasons": [
+            "walk_limit",
+            "laptop_unknown",
+            "wifi_unknown",
+            "budget"
+          ],
+          "walk": 26
+        },
+        {
+          "address": "2165 Polk St",
+          "basket": {
+            "cents": 415,
+            "drink": "Christmas Blonde Roast (seasonal)",
+            "food": ""
+          },
+          "hours": [
+            270,
+            1200
+          ],
+          "id": "starbucks",
+          "name": "Starbucks Polk Street",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 6
+        }
+      ],
+      "matches": [
+        {
+          "address": "2 Marina Blvd, Gatehouse",
+          "basket": {
+            "cents": 350,
+            "drink": "Equator Blend coffee, 10 oz",
+            "food": ""
+          },
+          "hours": [
+            390,
+            1020
+          ],
+          "id": "fort_mason",
+          "name": "Equator Fort Mason",
+          "reasons": [],
+          "walk": 16
+        },
+        {
+          "address": "1452 Franklin St",
+          "basket": {
+            "cents": 350,
+            "drink": "House brew",
+            "food": ""
+          },
+          "hours": [
+            420,
+            1380
+          ],
+          "id": "haraz",
+          "name": "Haraz Coffee House Franklin",
+          "reasons": [],
+          "walk": 18
+        },
+        {
+          "address": "2080 Chestnut St",
+          "basket": {
+            "cents": 380,
+            "drink": "Featured dark roast, small",
+            "food": ""
+          },
+          "hours": [
+            330,
+            1140
+          ],
+          "id": "peets",
+          "name": "Peet's Chestnut",
+          "reasons": [],
+          "walk": 18
+        }
+      ]
+    }
+  },
+  {
+    "id": "no_match",
+    "expected": [],
+    "result": {
+      "excluded": [
+        {
+          "address": "270 7th St",
+          "basket": {
+            "cents": 1275,
+            "drink": "Matcha Tonic",
+            "food": "Butter croissant"
+          },
+          "hours": [
+            390,
+            1020
+          ],
+          "id": "sightglass",
+          "name": "Sightglass SoMa",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 40
+        },
+        {
+          "address": "1030 Washington St",
+          "basket": null,
+          "hours": [
+            420,
+            840
+          ],
+          "id": "movement",
+          "name": "The Coffee Movement Chinatown",
+          "reasons": [
+            "basket_unknown"
+          ],
+          "walk": 24
+        },
+        {
+          "address": "2234 Polk St",
+          "basket": null,
+          "hours": [
+            315,
+            1020
+          ],
+          "id": "philz",
+          "name": "Philz Russian Hill",
+          "reasons": [
+            "basket_unknown"
+          ],
+          "walk": 5
+        },
+        {
+          "address": "2 Marina Blvd, Gatehouse",
+          "basket": {
+            "cents": 1050,
+            "drink": "Matcha latte",
+            "food": "Butter croissant"
+          },
+          "hours": [
+            390,
+            1020
+          ],
+          "id": "fort_mason",
+          "name": "Equator Fort Mason",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 16
+        },
+        {
+          "address": "2125 Polk St",
+          "basket": {
+            "cents": 1075,
+            "drink": "Matcha Royale Classic",
+            "food": "Lemon cake"
+          },
+          "hours": [
+            660,
+            1260
+          ],
+          "id": "teaspoon",
+          "name": "Teaspoon Polk",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 7
+        },
+        {
+          "address": "2080 Chestnut St",
+          "basket": {
+            "cents": 1055,
+            "drink": "Matcha latte, small",
+            "food": "Butter croissant"
+          },
+          "hours": [
+            330,
+            1140
+          ],
+          "id": "peets",
+          "name": "Peet's Chestnut",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 18
+        },
+        {
+          "address": "1452 Franklin St",
+          "basket": {
+            "cents": 1135,
+            "drink": "Matcha latte",
+            "food": "Walnut baklava square"
+          },
+          "hours": [
+            420,
+            1380
+          ],
+          "id": "haraz",
+          "name": "Haraz Coffee House Franklin",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 18
+        },
+        {
+          "address": "1138 Sutter St",
+          "basket": {
+            "cents": 1050,
+            "drink": "Matcha latte",
+            "food": "Butter croissant"
+          },
+          "hours": [
+            480,
+            840
+          ],
+          "id": "le_marais",
+          "name": "Le Marais Bakery Sutter",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 19
+        },
+        {
+          "address": "2123 Fillmore St",
+          "basket": null,
+          "hours": [
+            420,
+            1020
+          ],
+          "id": "jane",
+          "name": "Jane on Fillmore",
+          "reasons": [
+            "basket_unknown"
+          ],
+          "walk": 26
+        },
+        {
+          "address": "2165 Polk St",
+          "basket": {
+            "cents": 1350,
+            "drink": "Matcha Latte",
+            "food": "Egg White & Roasted Red Pepper Egg Bites"
+          },
+          "hours": [
+            270,
+            1200
+          ],
+          "id": "starbucks",
+          "name": "Starbucks Polk Street",
+          "reasons": [
+            "budget"
+          ],
+          "walk": 6
+        }
+      ],
+      "matches": []
+    }
+  }
+]

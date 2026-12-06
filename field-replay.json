@@ -1,0 +1,207 @@
+{
+  "description": "Retrospective replay with Friday afternoon and matcha only. A 60-minute stay, 20-minute walk cap and $14 budget are held fixed for comparison.",
+  "answers": [
+    [
+      "purpose",
+      "meet"
+    ],
+    [
+      "day",
+      5
+    ],
+    [
+      "arrival",
+      930
+    ],
+    [
+      "stay",
+      60
+    ],
+    [
+      "walk",
+      20
+    ],
+    [
+      "budget",
+      1400
+    ],
+    [
+      "drink",
+      "matcha"
+    ],
+    [
+      "food",
+      "none"
+    ]
+  ],
+  "result": {
+    "excluded": [
+      {
+        "address": "270 7th St",
+        "basket": {
+          "cents": 725,
+          "drink": "Matcha Tonic",
+          "food": ""
+        },
+        "hours": [
+          390,
+          1020
+        ],
+        "id": "sightglass",
+        "name": "Sightglass SoMa",
+        "reasons": [
+          "walk_limit"
+        ],
+        "walk": 40
+      },
+      {
+        "address": "1030 Washington St",
+        "basket": {
+          "cents": 700,
+          "drink": "Matcha latte (seasonal listing)",
+          "food": ""
+        },
+        "hours": [
+          420,
+          840
+        ],
+        "id": "movement",
+        "name": "The Coffee Movement Chinatown",
+        "reasons": [
+          "outside_hours",
+          "walk_limit"
+        ],
+        "walk": 24
+      },
+      {
+        "address": "2234 Polk St",
+        "basket": null,
+        "hours": [
+          315,
+          1020
+        ],
+        "id": "philz",
+        "name": "Philz Russian Hill",
+        "reasons": [
+          "basket_unknown"
+        ],
+        "walk": 5
+      },
+      {
+        "address": "1138 Sutter St",
+        "basket": {
+          "cents": 550,
+          "drink": "Matcha latte",
+          "food": ""
+        },
+        "hours": [
+          480,
+          900
+        ],
+        "id": "le_marais",
+        "name": "Le Marais Bakery Sutter",
+        "reasons": [
+          "outside_hours"
+        ],
+        "walk": 19
+      },
+      {
+        "address": "2123 Fillmore St",
+        "basket": null,
+        "hours": [
+          420,
+          1020
+        ],
+        "id": "jane",
+        "name": "Jane on Fillmore",
+        "reasons": [
+          "walk_limit",
+          "basket_unknown"
+        ],
+        "walk": 26
+      }
+    ],
+    "matches": [
+      {
+        "address": "2165 Polk St",
+        "basket": {
+          "cents": 635,
+          "drink": "Matcha Latte",
+          "food": ""
+        },
+        "hours": [
+          270,
+          1200
+        ],
+        "id": "starbucks",
+        "name": "Starbucks Polk Street",
+        "reasons": [],
+        "walk": 6
+      },
+      {
+        "address": "2125 Polk St",
+        "basket": {
+          "cents": 675,
+          "drink": "Matcha Royale Classic",
+          "food": ""
+        },
+        "hours": [
+          660,
+          1380
+        ],
+        "id": "teaspoon",
+        "name": "Teaspoon Polk",
+        "reasons": [],
+        "walk": 7
+      },
+      {
+        "address": "2 Marina Blvd, Gatehouse",
+        "basket": {
+          "cents": 600,
+          "drink": "Matcha latte",
+          "food": ""
+        },
+        "hours": [
+          390,
+          1020
+        ],
+        "id": "fort_mason",
+        "name": "Equator Fort Mason",
+        "reasons": [],
+        "walk": 16
+      },
+      {
+        "address": "2080 Chestnut St",
+        "basket": {
+          "cents": 580,
+          "drink": "Matcha latte, small",
+          "food": ""
+        },
+        "hours": [
+          330,
+          1140
+        ],
+        "id": "peets",
+        "name": "Peet's Chestnut",
+        "reasons": [],
+        "walk": 18
+      },
+      {
+        "address": "1452 Franklin St",
+        "basket": {
+          "cents": 785,
+          "drink": "Matcha latte",
+          "food": ""
+        },
+        "hours": [
+          420,
+          1380
+        ],
+        "id": "haraz",
+        "name": "Haraz Coffee House Franklin",
+        "reasons": [],
+        "walk": 18
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "early",
+    "name": "Early coffee to go",
+    "expected": [
+      "philz",
+      "starbucks",
+      "fort_mason",
+      "peets"
+    ],
+    "why": "At 06:45 Monday, Philz, Starbucks, Equator Fort Mason and Peet's have brewed coffee under $6 within 20 minutes. Philz has the shortest walk.",
+    "answers": [
+      [
+        "purpose",
+        "takeaway"
+      ],
+      [
+        "day",
+        1
+      ],
+      [
+        "arrival",
+        405
+      ],
+      [
+        "walk",
+        20
+      ],
+      [
+        "budget",
+        600
+      ],
+      [
+        "drink",
+        "coffee"
+      ],
+      [
+        "food",
+        "none"
+      ]
+    ]
+  },
+  {
+    "id": "sunday",
+    "name": "Sunday matcha and a catch-up",
+    "expected": [
+      "starbucks",
+      "teaspoon",
+      "fort_mason",
+      "peets",
+      "haraz"
+    ],
+    "why": "Five cafes qualify, and Starbucks ranks first with a six-minute walk and a listed $13.50 basket. Le Marais closes before 15:30.",
+    "answers": [
+      [
+        "purpose",
+        "meet"
+      ],
+      [
+        "day",
+        7
+      ],
+      [
+        "arrival",
+        870
+      ],
+      [
+        "stay",
+        60
+      ],
+      [
+        "walk",
+        20
+      ],
+      [
+        "budget",
+        1400
+      ],
+      [
+        "drink",
+        "matcha"
+      ],
+      [
+        "food",
+        "snack"
+      ]
+    ]
+  },
+  {
+    "id": "laptop",
+    "name": "Monday laptop session",
+    "expected": [
+      "fort_mason",
+      "haraz",
+      "peets"
+    ],
+    "why": "Fort Mason, Haraz, and Peet's pass the Wi-Fi, hours, and $4 budget checks. The 16-minute Fort Mason walk is shortest among the matches.",
+    "answers": [
+      [
+        "purpose",
+        "work"
+      ],
+      [
+        "day",
+        1
+      ],
+      [
+        "arrival",
+        600
+      ],
+      [
+        "stay",
+        60
+      ],
+      [
+        "walk",
+        20
+      ],
+      [
+        "budget",
+        400
+      ],
+      [
+        "drink",
+        "coffee"
+      ],
+      [
+        "food",
+        "none"
+      ],
+      [
+        "wifi",
+        "yes"
+      ]
+    ]
+  },
+  {
+    "id": "no_match",
+    "name": "Matcha and snack under $4",
+    "expected": [],
+    "why": "No recorded matcha-and-snack basket costs $4 or less. Some branches lack a priced snack or matcha in the snapshot.",
+    "answers": [
+      [
+        "purpose",
+        "takeaway"
+      ],
+      [
+        "day",
+        3
+      ],
+      [
+        "arrival",
+        660
+      ],
+      [
+        "walk",
+        40
+      ],
+      [
+        "budget",
+        400
+      ],
+      [
+        "drink",
+        "matcha"
+      ],
+      [
+        "food",
+        "snack"
+      ]
+    ]
+  }
+]
