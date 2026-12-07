@@ -139,7 +139,8 @@ question(day, 'Which day are you going?',
          [1-'Monday',2-'Tuesday',3-'Wednesday',4-'Thursday',5-'Friday',6-'Saturday',7-'Sunday']).
 question(arrival, 'What time will you arrive (San Francisco time)?', time).
 question(stay, 'How long do you plan to stay?',
-         [30-'30 minutes',60-'1 hour',90-'1 hour 30 minutes',120-'2 hours']).
+         [30-'30 minutes',60-'1 hour',90-'1 hour 30 minutes',120-'2 hours',
+          180-'3 hours',240-'4 hours',360-'6 hours']).
 question(walk, 'What is your maximum walk from the starting address?',
          [10-'10 minutes',15-'15 minutes',20-'20 minutes',30-'30 minutes',40-'40 minutes']).
 question(budget, 'What can you spend per person, before tax and tip?',
